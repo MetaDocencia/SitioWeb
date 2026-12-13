@@ -12,7 +12,7 @@ education:
   - course: Licenciada en Psicología
     institution: Universidad de Buenos Aires
     year: 2008
-email: "jesica.formoso@metadocencia.org"
+email: "jesica.formoso@gmail.com"
 interests:
 - Ciencia de datos
 - Ciencia Abierta
@@ -23,7 +23,7 @@ role: Medición de Impacto
 social:
 - icon: envelope
   icon_pack: fas
-  link: "mailto:jesica.formoso@metadocencia.org"
+  link: "mailto:jesica.formoso@gmail.com"
 - icon: github
   icon_pack: fab
   link: https://github.com/JFormoso
@@ -40,9 +40,8 @@ user_groups:
 
 **Experiencia y Trayectoria:**
 
-Jesica es Psicóloga cognitiva de la Universidad de Buenos Aires e investigadora asistente de CONICET. Se dedica a la docencia y la investigación, destacándose como organizadora del capítulo de Buenos Aires de R-Ladies. Además, es instructora certificada de RStudio y The Carpentries.
+Jesica es psicóloga cognitiva de la Universidad de Buenos Aires e investigadora adjunta de CONICET. Se dedica a la docencia y la investigación, y es instructora certificada de Posit (ex RStudio) y The Carpentries.
 
-Como organizadora de la comunidad en R-Ladies, Jesica promueve la diversidad y participación de mujeres en el ámbito de la ciencia de datos. 
-Su certificación como instructora refleja su compromiso con la educación y la difusión de habilidades en ciencia de datos.
+Como organizadora de la comunidad en RLadies+ Buenos Aires y parte del equipo global, Jesica promueve la diversidad de género en el ámbito de la programación y la ciencia de datos. 
 
 Hacia adentro del equipo, Jesi ha ganado el Premio Generosidad por compartir su enfoque meticuloso, sus grandes habilidades analíticas, su alegría y una dimensión única que aporta desde su perspectiva psi.
