@@ -12,7 +12,7 @@ education:
   - course: BSc in Psychology
     institution: University of Buenos Aires
     year: 2008
-email: "jesica.formoso@gmail.org"
+email: "jesica.formoso@gmail.com"
 interests:
 - Teaching and learning
 - Cognitive and experimental psychology
@@ -24,7 +24,7 @@ role: Impact Measurement
 social:
 - icon: envelope
   icon_pack: fas
-  link: "mailto:jesica.formoso@gmail.org"
+  link: "mailto:jesica.formoso@gmail.com"
 - icon: github
   icon_pack: fab
   link: https://github.com/JFormoso
