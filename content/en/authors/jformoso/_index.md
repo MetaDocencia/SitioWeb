@@ -9,10 +9,10 @@ education:
   - course: Doctor in Ethical, Humanistic and Social Medical Sciences
     institution: University of Buenos Aires
     year: 2017
-  - course: Licenciate in Psychology
+  - course: BSc in Psychology
     institution: University of Buenos Aires
     year: 2008
-email: "jesica.formoso@metadocencia.org"
+email: "jesica.formoso@gmail.com"
 interests:
 - Teaching and learning
 - Cognitive and experimental psychology
@@ -24,7 +24,7 @@ role: Impact Measurement
 social:
 - icon: envelope
   icon_pack: fas
-  link: "mailto:jesica.formoso@metadocencia.org"
+  link: "mailto:jesica.formoso@gmail.com"
 - icon: github
   icon_pack: fab
   link: https://github.com/JFormoso
@@ -40,10 +40,9 @@ user_groups:
 ---
 **Experience and Track Record**
 
-Jesica is a cognitive psychologist from the University of Buenos Aires and a tenured Research Assistant at CONICET. She is dedicated to teaching and research, standing out as an organizer of the Buenos Aires chapter of R-Ladies. She is also a certified instructor for RStudio and The Carpentries.
+Jesica is a cognitive psychologist from the University of Buenos Aires and a tenured Adjunct Researcher at CONICET. She is dedicated to teaching and research, and she is also a certified instructor for Posit (ex RStudio) and The Carpentries.
 
-As a community organizer at R-Ladies, Jesica promotes diversity and participation of women in the field of data science. 
-Her certification as an instructor reflects her commitment to education and dissemination of data science skills.
+As a community organizer at RLadies+ Buenos Aires and part of the global team, Jesica promotes diversity and participation of women in the field of programming and data science. 
 
-Inside the team, Jesi has won the Generosity Award for sharing her meticulous approach, her strong analytical skills, her joy and the unique dimension she brings from her psi perspective.
+As part of the team, Jesi has won the Generosity Award for sharing her meticulous approach, her strong analytical skills, her joy and the unique dimension she brings from her psi perspective.
 
